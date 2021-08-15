@@ -1,0 +1,3 @@
+Bienvenido a la **wiki!** del servidor del grupo complejidad de la universidad Distrital (**Complexud**).
+
+Este servidor está hecho con el **CMS** sin cabeza conocido como [Strapi](https://strapi.io/) desde donde se gestionan los datos y contenido de la página del grupo mediante una interfaz de usuario simple y agradable. Este cms está configurado para gestionar adicionalmente las imagenes y videos de los eventos y presentaciones que realiza el grupo a lo largo del año, así mismo tiene soporte para almacenar la información de los proyectos de investigación, así como las publicaciones que se realicen de éstos.
